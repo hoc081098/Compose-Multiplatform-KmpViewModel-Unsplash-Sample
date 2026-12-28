@@ -101,4 +101,4 @@ kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", versi
 
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 buildkonfig = { id = "com.codingfeline.buildkonfig", version = "0.15.1" }
-spotless = { id = "com.diffplug.gradle.spotless", version = "6.25.0" }
+spotless = { id = "com.diffplug.gradle.spotless", version = "8.10.2" }
